@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "VueblogApplication",
+            "request": "launch",
+            "mainClass": "com.niit.VueblogApplication",
+            "projectName": "vueblog"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-VueblogApplication<vueblog>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.niit.VueblogApplication",
+            "projectName": "vueblog",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
